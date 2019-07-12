@@ -2,7 +2,7 @@
 
 > *What? Are you sure? Whenever I make my service call async by returning a Task and name it Async, it will be exposed when the service proxy is created.* 
 
-Well I can tell you it is not. Whenever a service is started it is smart enough to expose the the result from your task and if needed rename you function to remove the Async addition. When creating a proxy it’s this synchronous version that will be wrapped in a Task and therefor can be used  a-synchronous with an await statement. The framework will remove the addition again and this time will call the service with the InvokeAsync method which allows us to wait for the result.
+Well I can tell you it is not. Whenever a service is started it is smart enough to expose the result from your task and if needed rename you function to remove the Async addition. When creating a proxy it’s this synchronous version that will be wrapped in a Task and therefor can be used  a-synchronous with an await statement. The framework will remove the addition again and this time will call the service with the InvokeAsync method which allows us to wait for the result.
 
 > *But this make no sense, does it?*
 
