@@ -79,7 +79,7 @@ Now I'm forced to use the *ReadFileAsync* with an await and make the Main functi
 
 > *Come on.... Now give me the solution!*
 
-Just bare with me just a little bot longer. 
+Just bare with me just a little bit longer. 
 
 Calling a WCF service is making a call, most of the time over http, to a named service. The url created is based on the name of the interface and the function called stripped of the Async addition. The solution will be to create an interface with both versions, so a Sync and Async version in the interface. But if we do that we have to implement both versions on the service as well since the interface is forcing us to do so. 
 
