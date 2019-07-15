@@ -98,7 +98,7 @@ On the client side, the interface is only used to define the name and signature,
     [OperationContract]
     string GetVersion();
     [OperationContract]
-    Task<string> ReadFileAsync(string fileName);
+    Task<string> ReadFileWithLineNumbersAsync(string fileName);
   }
 
   [ServiceContract(Name = "IMyService")]
