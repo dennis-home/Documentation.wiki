@@ -111,9 +111,9 @@ On the client side, the interface is only used to define the name and signature,
     Task<string>  GetVersionAsync();
 
     [OperationContract]
-    string ReadFile(string fileName);
+    string ReadFileWithLineNumbers(string fileName);
     [OperationContract]
-    Task<string> ReadFileAsync(string fileName);
+    Task<string> ReadFileWithLineNumbersAsync(string fileName);
   }
 ```
 
