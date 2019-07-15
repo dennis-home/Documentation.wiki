@@ -70,7 +70,7 @@ Do you notice that we do not have a function *ReadFileAsync* anymore! Like magic
 Let's make a small console application consuming our service by using the interface *IService*. 
 
 ```csharp
-static async Task Main(string[] args) {
+  static async Task Main(string[] args) {
     Client<IMyService> client = new Client<IMyService>();
 
     string version = client.Channel.GetVersion();
@@ -122,7 +122,7 @@ We do not have to make any changes to the implementation, but take a good look a
 Look at our implementation on the client's Main function.
 
 ```csharp
-static void Main(string[] args) {
+   static void Main(string[] args) {
       Client<IMyServiceContract> client = new Client<IMyServiceContract>();
 
       string version = client.Channel.GetVersion();
